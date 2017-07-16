@@ -1,5 +1,6 @@
 * [Home](https://github.com/cyberFund/cyber-markets/wiki)
 * [Getting Started](https://github.com/cyberFund/cyber-markets/wiki/Getting-Started)
+* [Exchanges Support](https://github.com/cyberFund/cyber-markets/wiki/Exchanges-Support)
 * [Roadmap](https://github.com/cyberFund/cyber-markets/wiki/Roadmap)
 * [Architecture](https://github.com/cyberFund/cyber-markets/wiki/Architecture)
 * [Open Questions](https://github.com/cyberFund/cyber-markets/wiki/Open-Questions)
