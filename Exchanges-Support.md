@@ -1,6 +1,6 @@
 # Exchanges support
 
-## Exchange trades support
+## Trades
 
 | exchange  | transport | realtime | gaps | new pairs | heartbeat  |
 |-----------|:---------:|:--------:|:----:|:---------:|:----------:|
