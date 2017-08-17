@@ -1,27 +1,43 @@
-### Fast development start
-## Run local RethinkDb using docker
+## Fast development start
 
+### Checkout the source
 ```
-docker run --name cm-rethink \
-    -p 28015:28015 \
-    -p 29015:29015 \
-    -p 8081:8080 \
-    -v "$PWD:/data" \
-    -d rethinkdb
+$ git clone git@github.com:cyberFund/cyber-markets.git
+$ cd cyber-markets/
+```
+### Import Cyber.Markets
+Import project using `build.gradle` gradle.
+
+### Run local kafka
+```bash
+cd devops/
+docker-compose up -d
 ```
 
-## Running Cyber.Markets
 
- Checkout the source :
+## Fast local start
 
+### Checkout the source
 ```
 $ git clone git@github.com:cyberFund/cyber-markets.git
 $ cd cyber-markets/
 ```
 
- To do run you need Java 8 or later. You can skip providing rethink properties, if they are same as below.
+### Build projects
+```bash
+./gradlew clean :stream-api:installDist
+./gradlew clean :connectors:installDist
+```
+
+### Run local kafka
+```bash
+cd devops/
+docker-compose up -d
+```
+
+### Run cyber.markets
+```bash
+stream-api/build/install/stream-api/bin/stream-api
+connectors/build/install/connectors/bin/connectors
 
 ```
-./gradlew bootRun -Drethink.host="127.0.0.1" -Drethink.port=28015
-```
-

@@ -8,6 +8,7 @@ Welcome to the Cyber.Markets wiki!
 ## What Is Cyber.Markets?
 
 Cyber.Markets is intend to collect cryptoasset's markets data, such as trades and orders.
+Provides some basic tickers analytics.
 
 <a name="purpose" />
 
@@ -15,6 +16,7 @@ Cyber.Markets is intend to collect cryptoasset's markets data, such as trades an
 
 Cyber.Markets is designed to do the following:
 * Collect trades from exchanges in real time
+* Calculation real time tickers
 * Add chains block-ids for participated in trade currencies
 * Gather real time order book information from exchanges
 

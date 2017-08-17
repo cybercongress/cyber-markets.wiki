@@ -4,13 +4,12 @@
 
 | exchange  | transport | realtime | gaps | new pairs | heartbeat  |
 |-----------|:---------:|:--------:|:----:|:---------:|:----------:|
-| Poloniex  |   ws-raw  |     y    |   n  |     y     |      n     |
+| Poloniex  |   ws-raw  |     y    |   n  |     n     |      n     |
 | Bitfinex  |   ws-raw  |     y    |   n  |     n     |      n     |
-| HitBtc    |   ws-raw  |     n    |   n  |     n     |      n     |
+| HitBtc    |   ws-raw  |     n    |   n  |     y     |      n     |
 | Bittrex   |           |          |      |           |            |
 | Kraken    |           |          |      |           |            |
-| Bitstamp  | ws-pusher |          |      |           |            |
-| BTC-E     | ws-pusher |          |      |           |            |
+| Bitstamp  | ws-pusher |     y    |   n  |     n     |      n     |
 | Liqui     |           |          |      |           |            |
 | Bitshares |           |          |      |           |            |
 
