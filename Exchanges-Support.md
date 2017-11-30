@@ -4,15 +4,27 @@
 
 | exchange  | transport | realtime | gaps | new pairs | heartbeat  |
 |-----------|:---------:|:--------:|:----:|:---------:|:----------:|
-| Poloniex  |   ws-raw  |     y    |   n  |     n     |      n     |
 | Bitfinex  |   ws-raw  |     y    |   n  |     n     |      n     |
-| HitBtc    |   ws-raw  |     n    |   n  |     y     |      n     |
+| BitHumb   |           |          |      |           |            |
 | Bittrex   |           |          |      |           |            |
-| Kraken    |           |          |      |           |            |
+| GDAX      |           |          |      |           |            |
+| Poloniex  |   ws-raw  |     y    |   n  |     n     |      n     |
+| Coinone   |           |          |      |           |            |
+| Binance   |           |          |      |           |            |
 | Bitstamp  | ws-pusher |     y    |   n  |     n     |      n     |
+| Kraken    |           |          |      |           |            |
+| HitBtc    |   ws-raw  |     n    |   n  |     y     |      n     |
+| EtherDelta|           |          |      |           |            |
 | Liqui     |           |          |      |           |            |
-| Bitshares |           |          |      |           |            |
-
+| [Ox](https://github.com/0xProject/standard-relayer-api/blob/master/README.md)        |           |          |      |           |            |
+| [Loopring](http://docs.loopring.org/English/projects/protocol/)  |           |          |      |           |            |
+| Ripple    |           |          |      |           |            |
+| Stellar   |           |          |      |           |            |
+| BitShares |           |          |      |           |            |
+| YoBit     |           |          |      |           |            |
+| Livecoin  |           |          |      |           |            |
+| Cryptopia |           |          |      |           |            |
+| Golos     |           |          |      |           |            |
 
 Where columns mean next:
 
