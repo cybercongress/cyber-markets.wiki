@@ -11,6 +11,8 @@
 
 # Exchanges to implement
 
+| exchange  | transport | realtime | gaps | new pairs | heartbeat  |   trades   |   orders   |
+|-----------|:---------:|:--------:|:----:|:---------:|:----------:|:----------:|:----------:|
 | BitHumb   |           |          |      |           |            |            |            |
 | Bittrex   |           |          |      |           |            |            |            |
 | Coinone   |           |          |      |           |            |            |            |
@@ -28,7 +30,7 @@
 | Livecoin  |           |          |      |           |            |            |            |
 | Cryptopia |           |          |      |           |            |            |            |
 
-Exchanges ordered in accordance with implementation principle
+Exchanges ordered in accordance with implementation priority
 
 Where columns mean next:
 
