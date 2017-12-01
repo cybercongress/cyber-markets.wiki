@@ -28,8 +28,8 @@
 
 Where columns mean next:
 
-* **_transport_** - transport used to supply data
-* **_realtime_** - realtime data flow
-* **_gaps_** - support for reducing history gaps caused by connectivity problems
-* **_new pairs_** - automatic subscribe on new tokens pairs added to exchange
-* **_heartbeat_** - whether live monitoring is enabled
+* **transport** - transport used to supply data
+* **realtime** - realtime data flow
+* **gaps** - support for reducing history gaps caused by connectivity problems
+* **new pairs** - automatic subscribe on new tokens pairs added to exchange
+* **heartbeat** - whether live monitoring is enabled
