@@ -11,6 +11,8 @@
 
 # Support roadmap
 
+| exchange  | transport | realtime | gaps | new pairs | heartbeat  |   trades   |   orders   |
+|-----------|:---------:|:--------:|:----:|:---------:|:----------:|:----------:|:----------:|
 | BitHumb   |           |          |      |           |            |            |            |
 | Bittrex   |           |          |      |           |            |            |            |
 | Kraken    |           |          |      |           |            |            |            |
