@@ -9,6 +9,14 @@
 | HitBtc    |   ws-raw  |     y    |   n  |     y     |      n     |      y     |      y     |
 | EtherDelta|    sc     |     y    |   n  |     y     |      n     |      y     |      y     |
 
+Where columns mean next:
+
+* **transport** - transport used to supply data
+* **realtime** - realtime data flow
+* **gaps** - support for reducing history gaps caused by connectivity problems
+* **new pairs** - automatic subscribe on new tokens pairs added to exchange
+* **heartbeat** - whether live monitoring is enabled
+
 # Support roadmap
 
 | exchange  | transport | realtime | gaps | new pairs | heartbeat  |   trades   |   orders   |
@@ -33,10 +41,4 @@
 Order means priority
 
 
-Where columns mean next:
 
-* **transport** - transport used to supply data
-* **realtime** - realtime data flow
-* **gaps** - support for reducing history gaps caused by connectivity problems
-* **new pairs** - automatic subscribe on new tokens pairs added to exchange
-* **heartbeat** - whether live monitoring is enabled
