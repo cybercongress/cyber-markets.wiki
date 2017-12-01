@@ -2,13 +2,13 @@
 
 ## Trades
 
-| exchange  | transport | realtime | gaps | new pairs | heartbeat  |
-|-----------|:---------:|:--------:|:----:|:---------:|:----------:|
-| Bitfinex  |   ws-raw  |     y    |   n  |     n     |      n     |
-| BitHumb   |           |          |      |           |            |
-| Bittrex   |           |          |      |           |            |
-| GDAX      |   ws-raw  |     y    |   n  |     n     |      n     |
-| Poloniex  |   ws-raw  |     y    |   n  |     n     |      n     |
+| exchange  | transport | realtime | gaps | new pairs | heartbeat  |   trades   |   orders   |
+|-----------|:---------:|:--------:|:----:|:---------:|:----------:|:----------:|:----------:|
+| Bitfinex  |   ws-raw  |     y    |   n  |     n     |      n     |            |            |
+| BitHumb   |           |          |      |           |            |            |            |
+| Bittrex   |           |          |      |           |            |            |            |
+| GDAX      |   ws-raw  |     y    |   n  |     n     |      n     |            |            |
+| Poloniex  |   ws-raw  |     y    |   n  |     n     |      n     |            |            |
 | Coinone   |           |          |      |           |            |
 | Binance   |           |          |      |           |            |
 | Bitstamp  | ws-pusher |     y    |   n  |     n     |      n     |
