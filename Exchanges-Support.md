@@ -1,30 +1,35 @@
-# Exchanges support
-
-## Trades
+# Supported Exchanges
 
 | exchange  | transport | realtime | gaps | new pairs | heartbeat  |   trades   |   orders   |
 |-----------|:---------:|:--------:|:----:|:---------:|:----------:|:----------:|:----------:|
-| Bitfinex  |   ws-raw  |     y    |   n  |     n     |      n     |            |            |
+| Bitfinex  |   ws-raw  |     y    |   n  |     n     |      n     |      y     |      y     |
+| GDAX      |   ws-raw  |     y    |   n  |     n     |      n     |      y     |      y     |
+| Poloniex  |   ws-raw  |     y    |   n  |     n     |      n     |      y     |      y     |
+| Bitstamp  | ws-pusher |     y    |   n  |     n     |      n     |      y     |      y     |
+| HitBtc    |   ws-raw  |     y    |   n  |     y     |      n     |      y     |      y     |
+| EtherDelta|    sc     |     y    |   n  |     y     |      n     |      y     |      y     |
+
+# Support roadmap
+
 | BitHumb   |           |          |      |           |            |            |            |
 | Bittrex   |           |          |      |           |            |            |            |
-| GDAX      |   ws-raw  |     y    |   n  |     n     |      n     |            |            |
-| Poloniex  |   ws-raw  |     y    |   n  |     n     |      n     |            |            |
-| Coinone   |           |          |      |           |            |
-| Binance   |           |          |      |           |            |
-| Bitstamp  | ws-pusher |     y    |   n  |     n     |      n     |
-| Kraken    |           |          |      |           |            |
-| HitBtc    |   ws-raw  |     y    |   n  |     y     |      n     |
-| EtherDelta|    sc     |     y    |   n  |     y     |      n     |
-| Liqui     |           |          |      |           |            |
-| [Ox](https://github.com/0xProject/standard-relayer-api/blob/master/README.md)        |           |          |      |           |            |
-| [Loopring](http://docs.loopring.org/English/projects/protocol/)  |           |          |      |           |            |
-| Ripple    |           |          |      |           |            |
-| Stellar   |           |          |      |           |            |
-| BitShares |           |          |      |           |            |
-| YoBit     |           |          |      |           |            |
-| Livecoin  |           |          |      |           |            |
-| Cryptopia |           |          |      |           |            |
-| Golos     |           |          |      |           |            |
+| Kraken    |           |          |      |           |            |            |            |
+| Coinone   |           |          |      |           |            |            |            |
+| Binance   |           |          |      |           |            |            |            |
+| [Ox](https://github.com/0xProject/standard-relayer-api/blob/master/README.md)        |           |          |      |           |            |            |
+| [Loopring](http://docs.loopring.org/English/projects/protocol/)  |           |          |      |           |            |            |
+| Ripple    |           |          |      |           |            |            |            |
+| Stellar   |           |          |      |           |            |            |            |
+| BitShares |           |          |      |           |            |            |            |
+| Golos     |           |          |      |           |            |            |            |
+| Steeem    |           |          |      |           |            |            |            |
+| Liqui     |           |          |      |           |            |            |            |
+| YoBit     |           |          |      |           |            |            |            |
+| Livecoin  |           |          |      |           |            |            |            |
+| Cryptopia |           |          |      |           |            |            |            |
+
+Order means priority
+
 
 Where columns mean next:
 
