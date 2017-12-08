@@ -20,3 +20,17 @@
 > * **{"subscribe":"trades","exchanges":["Poloniex","HitBtc"],"pairs":["BTC_ETH","ETH_USD"]}** 
 subscribe for given tokens pairs from all supported exchanges
 
+## Orders
+
+> * **{"subscribe":"orders"}** 
+ subscribe for all tokens pairs from all supported exchanges
+ 
+> * **{"subscribe":"orders","pairs":["BTC_ETH","ETH_USD"]}** 
+ subscribe for given tokens pairs from all supported exchanges
+ 
+> * **{"subscribe":"orders","exchanges":["Poloniex","HitBtc"]}** 
+ subscribe for all tokens  from given exchanges
+ 
+> * **{"subscribe":"orders","exchanges":["Poloniex","HitBtc"],"pairs":["BTC_ETH","ETH_USD"]}** 
+subscribe for given tokens pairs from all supported exchanges
+
