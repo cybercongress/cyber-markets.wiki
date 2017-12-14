@@ -4,6 +4,7 @@
 
 > * **{"get":"exchanges"}** - returns list of exchanges with supported pairs
 > * **{"get":"pairs"}** - return list of pairs from all exchanges
+> * **{"get":"pairs","tokens":["BTC","USD"]}** - return list of tokens with pairs where token is base or quote
 
 
 ## Trades
@@ -33,4 +34,3 @@ subscribe for given tokens pairs from all supported exchanges
  
 > * **{"subscribe":"orders","exchanges":["Poloniex","HitBtc"],"pairs":["BTC_ETH","ETH_USD"]}** 
 subscribe for given tokens pairs from all supported exchanges
-
