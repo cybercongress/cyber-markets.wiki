@@ -16,10 +16,10 @@
  subscribe for given tokens pairs from all supported exchanges
  
 > * **{"subscribe":"trades","exchanges":["Poloniex","HitBtc"]}** 
- subscribe for all tokens  from given exchanges
+ subscribe for all tokens from given exchanges
  
 > * **{"subscribe":"trades","exchanges":["Poloniex","HitBtc"],"pairs":["BTC_ETH","ETH_USD"]}** 
-subscribe for given tokens pairs from all supported exchanges
+subscribe for given tokens pairs from given exchanges
 
 ## Orders
 
@@ -30,7 +30,24 @@ subscribe for given tokens pairs from all supported exchanges
  subscribe for given tokens pairs from all supported exchanges
  
 > * **{"subscribe":"orders","exchanges":["Poloniex","HitBtc"]}** 
- subscribe for all tokens  from given exchanges
+ subscribe for all tokens from given exchanges
  
 > * **{"subscribe":"orders","exchanges":["Poloniex","HitBtc"],"pairs":["BTC_ETH","ETH_USD"]}** 
-subscribe for given tokens pairs from all supported exchanges
+subscribe for given tokens pairs from given exchanges
+
+## Tickers
+
+> * **{"subscribe":"tickers"}** 
+ subscribe for all tokens pairs from all supported exchanges
+ 
+> * **{"subscribe":"tickers","pairs":["BTC_ETH","ETH_USD"]}** 
+ subscribe for given tokens pairs from all supported exchanges
+
+> * **{"subscribe":"tickers","window_durations":["60000"]}** 
+ subscribe for given window durations from all supported exchanges
+ 
+> * **{"subscribe":"tickers","exchanges":["Poloniex","HitBtc"]}** 
+ subscribe for all tokens from given exchanges
+ 
+> * **{"subscribe":"tickers","exchanges":["Poloniex","HitBtc"],"pairs":["BTC_ETH","ETH_USD"]}** 
+subscribe for given tokens pairs from given exchanges
